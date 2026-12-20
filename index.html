@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MARTIN - SOFTWARE DEVELOPER</title>
+    <meta name="description" content="MARTIN is a software developer based in AT with experience in latest technologies and languages. Find out how he can help you build products.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#181818">
+    <meta property="og:title" content="MARTIN - SOFTWARE DEVELOPER">
+    <meta property="og:description" content="Portfolio of MARTIN, a software developer: about, tech stack, projects and contact.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+
+    <!-- Google Fonts: one request, only the weights/axes in use -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gantari:wght@400..700&family=Press+Start+2P&display=swap">
+
+    <!-- Bootstrap 5.3.3, trimmed to the classes this page uses (see README) -->
+    <link rel="stylesheet" href="css/bootstrap.custom.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-bxl-github" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12.026 2c-5.509 0-9.974 4.465-9.974 9.974 0 4.406 2.857 8.145 6.821 9.465.499.09.679-.217.679-.481 0-.237-.008-.865-.011-1.696-2.775.602-3.361-1.338-3.361-1.338-.452-1.152-1.107-1.459-1.107-1.459-.905-.619.069-.605.069-.605 1.002.07 1.527 1.028 1.527 1.028.89 1.524 2.336 1.084 2.902.829.091-.645.351-1.085.635-1.334-2.214-.251-4.542-1.107-4.542-4.93 0-1.087.389-1.979 1.024-2.675-.101-.253-.446-1.268.099-2.64 0 0 .837-.269 2.742 1.021a9.582 9.582 0 0 1 2.496-.336 9.554 9.554 0 0 1 2.496.336c1.906-1.291 2.742-1.021 2.742-1.021.545 1.372.203 2.387.099 2.64.64.696 1.024 1.587 1.024 2.675 0 3.833-2.33 4.675-4.552 4.922.355.308.675.916.675 1.846 0 1.334-.012 2.41-.012 2.737 0 .267.178.577.687.479C19.146 20.115 22 16.379 22 11.974 22 6.465 17.535 2 12.026 2z"/></symbol>
+<symbol id="i-bxl-linkedin-square" viewBox="0 0 24 24"><path d="M20 3H4a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1zM8.339 18.337H5.667v-8.59h2.672v8.59zM7.003 8.574a1.548 1.548 0 1 1 0-3.096 1.548 1.548 0 0 1 0 3.096zm11.335 9.763h-2.669V14.16c0-.996-.018-2.277-1.388-2.277-1.39 0-1.601 1.086-1.601 2.207v4.248h-2.667v-8.59h2.56v1.174h.037c.355-.675 1.227-1.387 2.524-1.387 2.704 0 3.203 1.778 3.203 4.092v4.71z"/></symbol>
+<symbol id="i-bxl-instagram" viewBox="0 0 24 24"><path d="M11.999 7.377a4.623 4.623 0 1 0 0 9.248 4.623 4.623 0 0 0 0-9.248zm0 7.627a3.004 3.004 0 1 1 0-6.008 3.004 3.004 0 0 1 0 6.008z"/><circle cx="16.806" cy="7.207" r="1.078"/><path d="M20.533 6.111A4.605 4.605 0 0 0 17.9 3.479a6.606 6.606 0 0 0-2.186-.42c-.963-.042-1.268-.054-3.71-.054s-2.755 0-3.71.054a6.554 6.554 0 0 0-2.184.42 4.6 4.6 0 0 0-2.633 2.632 6.585 6.585 0 0 0-.419 2.186c-.043.962-.056 1.267-.056 3.71 0 2.442 0 2.753.056 3.71.015.748.156 1.486.419 2.187a4.61 4.61 0 0 0 2.634 2.632 6.584 6.584 0 0 0 2.185.45c.963.042 1.268.055 3.71.055s2.755 0 3.71-.055a6.615 6.615 0 0 0 2.186-.419 4.613 4.613 0 0 0 2.633-2.633c.263-.7.404-1.438.419-2.186.043-.962.056-1.267.056-3.71s0-2.753-.056-3.71a6.581 6.581 0 0 0-.421-2.217zm-1.218 9.532a5.043 5.043 0 0 1-.311 1.688 2.987 2.987 0 0 1-1.712 1.711 4.985 4.985 0 0 1-1.67.311c-.95.044-1.218.055-3.654.055-2.438 0-2.687 0-3.655-.055a4.96 4.96 0 0 1-1.669-.311 2.985 2.985 0 0 1-1.719-1.711 5.08 5.08 0 0 1-.311-1.669c-.043-.95-.053-1.218-.053-3.654 0-2.437 0-2.686.053-3.655a5.038 5.038 0 0 1 .311-1.687c.305-.789.93-1.41 1.719-1.712a5.01 5.01 0 0 1 1.669-.311c.951-.043 1.218-.055 3.655-.055s2.687 0 3.654.055a4.96 4.96 0 0 1 1.67.311 2.991 2.991 0 0 1 1.712 1.712 5.08 5.08 0 0 1 .311 1.669c.043.951.054 1.218.054 3.655 0 2.436 0 2.698-.043 3.654h-.011z"/></symbol>
+<symbol id="i-bxs-file-pdf" viewBox="0 0 24 24"><path d="M8.267 14.68c-.184 0-.308.018-.372.036v1.178c.076.018.171.023.302.023.479 0 .774-.242.774-.651 0-.366-.254-.586-.704-.586zm3.487.012c-.2 0-.33.018-.407.036v2.61c.077.018.201.018.313.018.817.006 1.349-.444 1.349-1.396.006-.83-.479-1.268-1.255-1.268z"/><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zM9.498 16.19c-.309.29-.765.42-1.296.42a2.23 2.23 0 0 1-.308-.018v1.426H7v-3.936A7.558 7.558 0 0 1 8.219 14c.557 0 .953.106 1.22.319.254.202.426.533.426.923-.001.392-.131.723-.367.948zm3.807 1.355c-.42.349-1.059.515-1.84.515-.468 0-.799-.03-1.024-.06v-3.917A7.947 7.947 0 0 1 11.66 14c.757 0 1.249.136 1.633.426.415.308.675.799.675 1.504 0 .763-.279 1.29-.663 1.615zM17 14.77h-1.532v.911H16.9v.734h-1.432v1.604h-.906V14.03H17v.74zM14 9h-1V4l5 5h-4z"/></symbol>
+<symbol id="i-bxl-python" viewBox="0 0 24 24"><path d="M9.585 11.692h4.328s2.432.039 2.432-2.35V5.391S16.714 3 11.936 3C7.362 3 7.647 4.983 7.647 4.983l.006 2.055h4.363v.617H5.92s-2.927-.332-2.927 4.282 2.555 4.45 2.555 4.45h1.524v-2.141s-.083-2.554 2.513-2.554zm-.056-5.74a.784.784 0 1 1 0-1.57.784.784 0 1 1 0 1.57z"/><path d="M18.452 7.532h-1.524v2.141s.083 2.554-2.513 2.554h-4.328s-2.432-.04-2.432 2.35v3.951s-.369 2.391 4.409 2.391c4.573 0 4.288-1.983 4.288-1.983l-.006-2.054h-4.363v-.617h6.097s2.927.332 2.927-4.282-2.555-4.451-2.555-4.451zm-3.981 10.436a.784.784 0 1 1 0 1.57.784.784 0 1 1 0-1.57z"/></symbol>
+<symbol id="i-bxl-javascript" viewBox="0 0 24 24"><path d="M3 3h18v18H3V3zm16.525 13.707c-.131-.821-.666-1.511-2.252-2.155-.552-.259-1.165-.438-1.349-.854-.068-.248-.078-.382-.034-.529.113-.484.687-.629 1.137-.495.293.09.563.315.732.676.775-.507.775-.507 1.316-.844-.203-.314-.304-.451-.439-.586-.473-.528-1.103-.798-2.126-.775l-.528.067c-.507.124-.991.395-1.283.754-.855.968-.608 2.655.427 3.354 1.023.765 2.521.933 2.712 1.653.18.878-.652 1.159-1.475 1.058-.607-.136-.945-.439-1.316-1.002l-1.372.788c.157.359.337.517.607.832 1.305 1.316 4.568 1.249 5.153-.754.021-.067.18-.528.056-1.237l.034.049zm-6.737-5.434h-1.686c0 1.453-.007 2.898-.007 4.354 0 .924.047 1.772-.104 2.033-.247.517-.886.451-1.175.359-.297-.146-.448-.349-.623-.641-.047-.078-.082-.146-.095-.146l-1.368.844c.229.473.563.879.994 1.137.641.383 1.502.507 2.404.305.588-.17 1.095-.519 1.358-1.059.384-.697.302-1.553.299-2.509.008-1.541 0-3.083 0-4.635l.003-.042z"/></symbol>
+<symbol id="i-bxl-git" viewBox="0 0 24 24"><path d="m21.62 11.108-8.731-8.729a1.292 1.292 0 0 0-1.823 0L9.257 4.19l2.299 2.3a1.532 1.532 0 0 1 1.939 1.95l2.214 2.217a1.53 1.53 0 0 1 1.583 2.531c-.599.6-1.566.6-2.166 0a1.536 1.536 0 0 1-.337-1.662l-2.074-2.063V14.9c.146.071.286.169.407.29a1.537 1.537 0 0 1 0 2.166 1.536 1.536 0 0 1-2.174 0 1.528 1.528 0 0 1 0-2.164c.152-.15.322-.264.504-.339v-5.49a1.529 1.529 0 0 1-.83-2.008l-2.26-2.271-5.987 5.982c-.5.504-.5 1.32 0 1.824l8.731 8.729a1.286 1.286 0 0 0 1.821 0l8.69-8.689a1.284 1.284 0 0 0 .003-1.822"/></symbol>
+<symbol id="i-bxl-aws" viewBox="0 0 24 24"><path d="M18.75 11.35a4.32 4.32 0 0 1-.79-.08 3.9 3.9 0 0 1-.73-.23l-.17-.04h-.12q-.15 0-.15.21v.33a.43.43 0 0 0 0 .19.5.5 0 0 0 .21.19 3 3 0 0 0 .76.26 4.38 4.38 0 0 0 1 .12 3 3 0 0 0 1-.14 1.94 1.94 0 0 0 .73-.37 1.81 1.81 0 0 0 .49-.58 1.79 1.79 0 0 0 .17-.78 1.54 1.54 0 0 0-.3-.93 2.15 2.15 0 0 0-1-.64l-.95-.3a2 2 0 0 1-.73-.36.65.65 0 0 1-.2-.47.66.66 0 0 1 .31-.6 1.82 1.82 0 0 1 .89-.18 2.89 2.89 0 0 1 1.27.26.79.79 0 0 0 .26.08c.1 0 .15-.08.15-.22v-.36a.38.38 0 0 0-.06-.22.56.56 0 0 0-.2-.16 1.55 1.55 0 0 0-.28-.12 3.44 3.44 0 0 0-.38-.11l-.44-.1A3.4 3.4 0 0 0 19 6a2.82 2.82 0 0 0-.83.11 2.19 2.19 0 0 0-.7.35A1.61 1.61 0 0 0 17 7a1.5 1.5 0 0 0-.18.74 1.6 1.6 0 0 0 .33 1 2.08 2.08 0 0 0 1.06.68l1 .3a1.58 1.58 0 0 1 .67.34.66.66 0 0 1 .18.47.72.72 0 0 1-.35.63 1.83 1.83 0 0 1-.96.19zM12.94 6.5a.48.48 0 0 0-.13-.26.37.37 0 0 0-.26-.07H12a.43.43 0 0 0-.26.07.42.42 0 0 0-.13.26l-1 4.4-1.14-4.4a.48.48 0 0 0-.14-.26s-.13-.07-.26-.07h-.65c-.11 0-.16.06-.16.17a1.22 1.22 0 0 0 .06.27l1.56 5.14A.61.61 0 0 0 10 12a.45.45 0 0 0 .26.06h.57a.49.49 0 0 0 .27-.06.57.57 0 0 0 .12-.27l1-4.28 1 4.29a.42.42 0 0 0 .12.26.4.4 0 0 0 .27.07h.57a.41.41 0 0 0 .25-.07.44.44 0 0 0 .14-.26l1.61-5.14a.73.73 0 0 0 0-.16.52.52 0 0 0 0-.11.15.15 0 0 0-.17-.17h-.62a.45.45 0 0 0-.26.07.68.68 0 0 0-.13.26L14 11zM5.77 8.63a5.92 5.92 0 0 0-.71-.05 2.42 2.42 0 0 0-1.63.52 1.72 1.72 0 0 0-.6 1.37 1.7 1.7 0 0 0 .49 1.28 1.82 1.82 0 0 0 1.33.48 2.48 2.48 0 0 0 2-.92 3.5 3.5 0 0 0 .2.39 2.34 2.34 0 0 0 .24.31.26.26 0 0 0 .37 0l.42-.28a.28.28 0 0 0 .13-.2.27.27 0 0 0 0-.16 3.63 3.63 0 0 1-.21-.47 2 2 0 0 1-.07-.6V8.19a2.2 2.2 0 0 0-.55-1.64A2.42 2.42 0 0 0 5.33 6a3.9 3.9 0 0 0-1 .13 3.9 3.9 0 0 0-.84.3.47.47 0 0 0-.18.14.37.37 0 0 0 0 .23v.33c0 .14 0 .2.14.2a.26.26 0 0 0 .11 0l.23-.08A4.32 4.32 0 0 1 4.42 7a3 3 0 0 1 .72-.09 1.5 1.5 0 0 1 1.08.31 1.46 1.46 0 0 1 .31 1.06v.49zm.78.9v.27a2.36 2.36 0 0 1-.07.58 1.06 1.06 0 0 1-.23.43 1.38 1.38 0 0 1-.63.42 2.12 2.12 0 0 1-.68.12.94.94 0 0 1-.7-.24.92.92 0 0 1-.24-.71.92.92 0 0 1 .33-.76 1.52 1.52 0 0 1 1-.27h.62a5.67 5.67 0 0 1 .6.16zM19.76 15a19.68 19.68 0 0 1-7.55 1.54 20 20 0 0 1-9.9-2.62c-.24-.15-.43.1-.22.29A14.68 14.68 0 0 0 12 18a14.4 14.4 0 0 0 8.1-2.47c.34-.31.03-.72-.34-.53z"/><path d="M18.38 14.06c-.19.14-.16.33.05.3.71-.09 2.28-.27 2.56.09s-.31 1.83-.58 2.49c-.08.2.1.28.28.13a3.9 3.9 0 0 0 1.23-3.34 3.94 3.94 0 0 0-3.54.33z"/></symbol>
+<symbol id="i-bxl-html5" viewBox="0 0 24 24"><path d="M4.136 3.012h15.729l-1.431 16.15-6.451 1.826-6.414-1.826-1.433-16.15zm5.266 7.302-.173-2.035 7.533.002.173-1.963-9.87-.002.522 5.998h6.835l-.243 2.566-2.179.602-2.214-.605-.141-1.58H7.691l.247 3.123L12 17.506l4.028-1.08.558-6.111H9.402v-.001z"/></symbol>
+<symbol id="i-bxl-css3" viewBox="0 0 24 24"><path d="M4.192 3.143h15.615l-1.42 16.034-6.404 1.812-6.369-1.813L4.192 3.143zM16.9 6.424l-9.8-.002.158 1.949 7.529.002-.189 2.02H9.66l.179 1.913h4.597l-.272 2.62-2.164.598-2.197-.603-.141-1.569h-1.94l.216 2.867L12 17.484l3.995-1.137.905-9.923z"/></symbol>
+<symbol id="i-bxl-visual-studio" viewBox="0 0 24 24"><path d="m21.29 4.1-4.12-2a1.36 1.36 0 0 0-.48-.1h-.08a1.18 1.18 0 0 0-.72.24l-.14.12-7.88 7.19L4.44 7a.83.83 0 0 0-.54-.17.88.88 0 0 0-.53.17l-1.1 1a.8.8 0 0 0-.27.61.84.84 0 0 0 .27.62l3 2.71-3 2.72a.84.84 0 0 0 0 1.23l1.1 1a.89.89 0 0 0 .6.22.93.93 0 0 0 .47-.17l3.43-2.61 7.88 7.19a1.2 1.2 0 0 0 .76.36h.17a1 1 0 0 0 .49-.12l4.12-2a1.25 1.25 0 0 0 .71-1.1V5.23a1.26 1.26 0 0 0-.71-1.13zM17 16.47l-6-4.53 6-4.53z"/></symbol>
+<symbol id="i-bxl-mongodb" viewBox="0 0 24 24"><path d="M13.74 4.23c-.84-1-1.57-2-1.71-2.22H12c-.14.21-.87 1.22-1.71 2.22-7.2 9.19 1.14 15.39 1.14 15.39l.07.05c.06.95.22 2.33.22 2.33h.62s.15-1.37.21-2.33l.07-.06s8.32-6.19 1.12-15.38zM12 19.48a3.48 3.48 0 0 1-.48-.48L12 9l.45 10a3.57 3.57 0 0 1-.45.48z"/></symbol>
+<symbol id="i-bxl-postgresql" viewBox="0 0 24 24"><path d="M10.74 12.89v-.11c.06-.15.12-.29.19-.43a5.15 5.15 0 0 0 .26-3.74.86.86 0 0 0-.66-.74 3.12 3.12 0 0 0-2.08.61v.18a11.34 11.34 0 0 1-.06 2.41 2.37 2.37 0 0 0 .62 2 2 2 0 0 0 1.43.63 8.05 8.05 0 0 1 .3-.81zM10 8.58a.36.36 0 0 1-.09-.23.19.19 0 0 1 .09-.12.74.74 0 0 1 .48-.07c.25 0 .5.16.48.34a.51.51 0 0 1-.49.33h-.06a.63.63 0 0 1-.41-.25z"/><path d="M7.88 11a12.58 12.58 0 0 0 .06-2.3v-.28a7 7 0 0 1 1.54-4.55c-1-.32-3.4-1-4.87.1-.9.64-1.32 1.84-1.23 3.55a24.85 24.85 0 0 0 1 4.4c.68 2.22 1.45 3.62 2.11 3.85.1 0 .41.13.86-.41.64-.76 1.23-1.41 1.5-1.7l-.19-.19A2.89 2.89 0 0 1 7.88 11zm3.5 3.4c-.16-.06-.24-.1-.42.11a2.52 2.52 0 0 0-.29.35c-.35.43-.5.58-1.51.79a2 2 0 0 0-.4.11 1 1 0 0 0 .37.16 2.21 2.21 0 0 0 2.5-.8.41.41 0 0 0 0-.35.59.59 0 0 0-.25-.37zm6.29-5.82a5.29 5.29 0 0 0 .08-.79c-.66-.08-1.42-.07-1.72.36-.58.83.56 2.88 1 3.75a4.34 4.34 0 0 1 .26.48 1.79 1.79 0 0 0 .15.31 3.72 3.72 0 0 0 .16-2.13 7.51 7.51 0 0 1-.07-1.05 6 6 0 0 1 .14-.93zm-.56-.16a.6.6 0 0 1-.32.17h-.06a.47.47 0 0 1-.44-.3c0-.14.2-.24.44-.28s.48 0 .5.15a.38.38 0 0 1-.12.26z"/><path d="M17 4.88a6.06 6.06 0 0 1 1.37 2.57.71.71 0 0 1 0 .15 5.67 5.67 0 0 1-.09 1.06 7.11 7.11 0 0 0-.09.86 6.61 6.61 0 0 0 .07 1 4 4 0 0 1-.36 2.71l.07.08c2.22-3.49 3-7.54 2.29-8.43a4.77 4.77 0 0 0-3.81-1.8 7.34 7.34 0 0 0-1.63.16A6.17 6.17 0 0 1 17 4.88z"/><path d="M21.65 14c-.07-.2-.37-.85-1.47-.62a6.28 6.28 0 0 1-1 .13 19.74 19.74 0 0 0 2.06-4.88c.37-1.45.66-3.39-.11-4.38A5.91 5.91 0 0 0 16.37 2a8.44 8.44 0 0 0-2.46.35 9.38 9.38 0 0 0-1.45-.14 4.8 4.8 0 0 0-2.46.62 12.22 12.22 0 0 0-1.77-.44A5.44 5.44 0 0 0 4 3.05c-1.24.87-1.81 2.39-1.71 4.52a26.28 26.28 0 0 0 1 4.67A15.76 15.76 0 0 0 4.4 15a3.39 3.39 0 0 0 1.75 1.83 1.71 1.71 0 0 0 1.69-.37 2 2 0 0 0 1 .59 3.65 3.65 0 0 0 2.35-.14v.81a8.46 8.46 0 0 0 .31 2.36 1 1 0 0 1 0 .13 3 3 0 0 0 .71 1.24 2.08 2.08 0 0 0 1.49.56 3 3 0 0 0 .7-.08 3.27 3.27 0 0 0 2.21-1.27 7.34 7.34 0 0 0 .91-4v-.26h.17a5.24 5.24 0 0 0 2.4-.4c.45-.23 1.91-1 1.56-2zm-1.81 1.47a4.7 4.7 0 0 1-1.8.34 2.62 2.62 0 0 1-.79-.1c-.1.94-.32 2.69-.45 3.42a2.47 2.47 0 0 1-2.25 2.3 3.23 3.23 0 0 1-.66.07A2 2 0 0 1 12 20a16.77 16.77 0 0 1-.28-4.06 2.56 2.56 0 0 1-1.78.66 3.94 3.94 0 0 1-.94-.13c-.09 0-.87-.23-.86-.73s.66-.59.9-.64c.86-.18.92-.25 1.19-.59a2.79 2.79 0 0 1 .19-.24 2.56 2.56 0 0 1-1.11-.3c-.23.25-.86.93-1.54 1.74a1.43 1.43 0 0 1-1.11.63 1.23 1.23 0 0 1-.35 0C5.43 16 4.6 14.55 3.84 12a25.21 25.21 0 0 1-1-4.53c-.1-1.92.4-3.28 1.47-4 1.92-1.36 5-.31 5.7-.06a4 4 0 0 1 2.41-.66 5.58 5.58 0 0 1 1.4.18 7.51 7.51 0 0 1 2.5-.4 5.35 5.35 0 0 1 4.32 2c.69.88.23 3 0 3.89a18.84 18.84 0 0 1-2.41 5.41c.16.11.65.31 2 0 .46-.1.73 0 .82.25.22.55-.7 1.13-1.21 1.37z"/><path d="M17.43 13.59a4 4 0 0 1-.62-1c0-.07-.12-.24-.23-.43-.58-1-1.79-3.22-1-4.34a2.16 2.16 0 0 1 2.12-.61 6.28 6.28 0 0 0-1.13-1.94 5.41 5.41 0 0 0-4.13-2 3.34 3.34 0 0 0-2.55.95A5.82 5.82 0 0 0 8.51 7.8l.15-.08A3.7 3.7 0 0 1 10 7.3a1.45 1.45 0 0 1 1.76 1.19 5.73 5.73 0 0 1-.29 4.09 3.29 3.29 0 0 0-.17.39v.11c-.1.27-.19.52-.25.73a.94.94 0 0 1 .57.07 1.16 1.16 0 0 1 .62.74v.16a.28.28 0 0 1 0 .09 22.22 22.22 0 0 0 .22 4.9 1.5 1.5 0 0 0 2 1.09A1.92 1.92 0 0 0 16.25 19c.15-.88.45-3.35.49-3.88 0-1.06.52-1.27.84-1.36z"/><path d="m18 14.33-.08-.06h-.12c-.26.07-.5.14-.47.8a1.9 1.9 0 0 0 .93.12 4.29 4.29 0 0 0 1.38-.29 3 3 0 0 0 .79-.52 3.47 3.47 0 0 1-2.43-.05z"/></symbol>
+<symbol id="i-bxs-terminal" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zM6.414 15.707 5 14.293 7.293 12 5 9.707l1.414-1.414L10.121 12l-3.707 3.707zM19 16h-7v-2h7v2z"/></symbol>
+<symbol id="i-bx-code-curly" viewBox="0 0 24 24"><path d="M9 22h1v-2h-.989C8.703 19.994 6 19.827 6 16c0-1.993-.665-3.246-1.502-4C5.335 11.246 6 9.993 6 8c0-3.827 2.703-3.994 3-4h1V2H8.998C7.269 2.004 4 3.264 4 8c0 2.8-1.678 2.99-2.014 3L2 13c.082 0 2 .034 2 3 0 4.736 3.269 5.996 5 6zm13-11c-.082 0-2-.034-2-3 0-4.736-3.269-5.996-5-6h-1v2h.989c.308.006 3.011.173 3.011 4 0 1.993.665 3.246 1.502 4-.837.754-1.502 2.007-1.502 4 0 3.827-2.703 3.994-3 4h-1v2h1.002C16.731 21.996 20 20.736 20 16c0-2.8 1.678-2.99 2.014-3L22 11z"/></symbol>
+<symbol id="i-bxl-kubernetes" viewBox="0 0 24 24"><path d="m10.013 13.738-2.254.387a4.475 4.475 0 0 0 1.753 2.231l.865-2.095a.27.27 0 0 0 .022-.228c-.022-.18-.204-.295-.386-.295zm.865-2.914c.205 0 .387-.159.387-.364l.114-2.277-.456.091a4.516 4.516 0 0 0-2.118 1.162l1.89 1.343c.069.022.115.045.183.045zm-1.002 1.48a.366.366 0 0 0-.045-.524l-1.685-1.503a4.797 4.797 0 0 0-.661 2.778l2.209-.637c.091-.023.137-.046.182-.114zm1.457.797.616.296.614-.296.16-.661-.433-.546h-.683l-.433.546zm1.344-2.436c.114.159.341.182.5.091l1.867-1.32a4.286 4.286 0 0 0-2.573-1.23l.137 2.3a.215.215 0 0 0 .069.159z"/><path d="m21.944 14.103-1.73-7.446c-.113-.364-.387-.66-.729-.842L12.541 2.49c-.182-.091-.387-.114-.569-.114s-.387 0-.569.045L4.457 5.769a1.22 1.22 0 0 0-.683.842l-1.708 7.492c-.068.387.023.774.25 1.093l4.805 5.943c.273.273.66.456 1.047.479h7.651c.41.045.797-.137 1.048-.479l4.805-5.943c.227-.319.318-.706.272-1.093zm-2.845.501c-.046 0-.068 0-.114-.023-.022-.023-.022-.023-.045-.023-.046 0-.068-.022-.092-.022-.091-.023-.159-.068-.25-.114a.32.32 0 0 1-.137-.045h-.022a3.91 3.91 0 0 0-.729-.205h-.022a.26.26 0 0 0-.182.068s0 .023-.023.023l-.183-.024a5.628 5.628 0 0 1-2.46 3.097l.068.182s-.022 0-.022.022a.264.264 0 0 0-.022.228c.091.228.205.455.364.66v.045a.396.396 0 0 1 .091.114.81.81 0 0 1 .159.228c.023.022.046.045.046.068 0 0 .022 0 .022.022a.582.582 0 0 1 .023.342.38.38 0 0 1-.205.25c-.068.022-.114.045-.183.045a.511.511 0 0 1-.433-.273c-.022 0-.022-.022-.022-.022-.022-.023-.022-.045-.046-.068-.045-.068-.068-.159-.091-.25l-.046-.137v-.022a3.816 3.816 0 0 0-.296-.706.353.353 0 0 0-.182-.137c0-.023 0-.023-.023-.023l-.091-.159c-.228.068-.479.159-.729.205-.41.114-.82.159-1.229.159a5.368 5.368 0 0 1-1.981-.364l-.091.182c0 .023 0 .023-.023.023a.35.35 0 0 0-.182.137c-.114.228-.228.455-.296.706l-.045.137c-.023.091-.068.159-.091.25-.022.023-.045.045-.045.068-.023 0-.023.022-.023.022a.508.508 0 0 1-.433.273.434.434 0 0 1-.159-.045.469.469 0 0 1-.182-.615c.023 0 .023-.023.023-.023.022-.023.022-.045.045-.068.068-.091.114-.182.159-.228s.068-.068.091-.114v-.023a3.73 3.73 0 0 0 .364-.66.268.268 0 0 0-.023-.228s-.022 0-.022-.022l.114-.16a3.578 3.578 0 0 1-.615-.41 5.493 5.493 0 0 1-1.867-2.664l-.205.022s0-.022-.023-.022a.256.256 0 0 0-.182-.068h-.022a4.015 4.015 0 0 0-.751.205h-.024c-.045 0-.091.023-.137.046-.068.022-.159.068-.25.091-.022 0-.091-.022-.091 0 0 .023 0 .023-.023.023-.045.023-.068.023-.114.023a.424.424 0 0 1-.456-.319.445.445 0 0 1 .364-.524c.023-.023.023-.023.046-.023.045 0 .068-.022.091-.022.091 0 .182-.023.273-.023.045-.022.091-.022.137-.022a4.2 4.2 0 0 0 .774-.137c.068-.046.137-.091.16-.16 0 0 .022 0 .022-.022l.182-.046c-.205-1.298.091-2.618.797-3.734.022-.045.045-.068.068-.114l-.131-.132a.106.106 0 0 1-.004.019v-.023l.004.004c.01-.065-.031-.145-.072-.186-.182-.182-.41-.319-.638-.455l-.136-.069a2.587 2.587 0 0 1-.251-.136c-.022 0-.068-.045-.068-.045s0-.023-.022-.023a.49.49 0 0 1-.092-.639c.068-.114.182-.159.319-.159a.54.54 0 0 1 .319.114l.023.023c.022.022.045.022.068.045.068.069.114.137.182.205.023.022.068.045.091.091.159.182.364.364.569.524.045.022.091.045.137.045.045 0 .068-.023.091-.023h.023l.137.091a5.426 5.426 0 0 1 2.801-1.594c.273-.046.523-.091.774-.114l.023-.182v-.045c.068-.045.091-.114.114-.182 0-.273 0-.524-.045-.774v-.023c0-.045 0-.091-.023-.137a1.129 1.129 0 0 1-.045-.273v-.113c0-.114.045-.228.137-.319.114-.114.25-.182.387-.159a.45.45 0 0 1 .387.478v.137c-.023.091-.023.182-.045.273 0 .045-.023.091-.023.136v.023c-.048.273-.048.524-.048.774.023.068.045.136.114.182v-.023l.023.182a5.84 5.84 0 0 1 2.96 1.184c.183.182.387.364.569.546l.183-.114h.022c.022.023.068.023.091.023.046 0 .091-.023.137-.045.205-.137.41-.319.569-.501.022-.023.068-.046.091-.091.046-.068.114-.137.183-.205.022 0 .045-.022.068-.045l.022-.023a.546.546 0 0 1 .318-.114c.114 0 .251.068.319.16.159.205.113.478-.091.637 0 .023.022.023 0 .046-.023.022-.046.022-.068.045-.092.045-.16.091-.251.137l-.137.068a4.104 4.104 0 0 0-.638.455c-.045.046-.068.137-.068.205v.023l-.136.137c.364.569.638 1.207.797 1.867.137.66.182 1.343.091 2.003l.182.046a.278.278 0 0 0 .16.159c.25.068.523.114.773.137h.023a.297.297 0 0 0 .137.022c.091 0 .182 0 .272.023.046 0 .092 0 .092.023 0 .022.022.022.045.022a.537.537 0 0 1 .41.479.49.49 0 0 1-.453.32z"/><path d="M12.085 14.718a.352.352 0 0 0-.455.091l-1.116 2.027c.456.136.957.228 1.435.228.341 0 .66-.045.979-.114.159-.045.296-.068.433-.091l-1.093-1.981c-.069-.069-.115-.115-.183-.16zm3.644-4.441-1.708 1.548a.36.36 0 0 0-.091.16c-.046.205.068.41.273.455l2.163.615a4.375 4.375 0 0 0-.092-1.435 4.63 4.63 0 0 0-.545-1.343zm-2.073 3.484a.371.371 0 0 0-.205.433l.889 2.141a4.366 4.366 0 0 0 1.366-1.366c.182-.25.318-.547.433-.865l-2.277-.387a.634.634 0 0 0-.206.044z"/></symbol>
+<symbol id="i-bxs-chevron-left" viewBox="0 0 24 24"><path d="M13.939 4.939 6.879 12l7.06 7.061 2.122-2.122L11.121 12l4.94-4.939z"/></symbol>
+<symbol id="i-bx-play" viewBox="0 0 24 24"><path d="M7 6v12l10-6z"/></symbol>
+<symbol id="i-bxs-chevron-right" viewBox="0 0 24 24"><path d="M10.061 19.061 17.121 12l-7.06-7.061-2.122 2.122L12.879 12l-4.94 4.939z"/></symbol>
+<symbol id="i-bx-link-external" viewBox="0 0 24 24"><path d="m13 3 3.293 3.293-7 7 1.414 1.414 7-7L21 11V3z"/><path d="M19 19H5V5h7l-2-2H5c-1.103 0-2 .897-2 2v14c0 1.103.897 2 2 2h14c1.103 0 2-.897 2-2v-5l-2-2v7z"/></symbol>
+</svg>
+
+    <a class="visually-hidden-focusable skip-link" href="#about">Skip to content</a>
+
+    <main>
+    <div class="container-fluid">
+        <!-- Home -->
+        <header>
+            <img src="assets/img/grid.webp" alt="" width="1280" height="1280" class="home_grid">
+            <div class="row g-0 home_row align-items-center justify-content-center">
+                <div class="col-lg-5 center-block self_details">
+                    <div class="greeting">Hi I'm</div>
+                    <h1 class="name"><span class="name_border">MARTIN</span></h1>
+                    <div class="position">a Software Developer.</div>
+                </div>
+                <div class="col-lg-7 explorer_window_home">
+                    <div class="row">
+                        <div class="link_bar" aria-hidden="true">
+                            <span class="dot"></span> <span class="dot"></span> <span class="dot"></span>
+                        </div>
+                    </div>
+                    <nav class="row" aria-label="Sections">
+                        <div class="link_content">
+                            <div class="row">
+                            <div class="col-4 folder">
+                                <div class="folder_box">
+                                    <a class="folder_inner_box" href="#about" aria-label="About"><span class="document"></span></a>
+                                </div>
+                                <div class="folder_info" aria-hidden="true">ABOUT</div>
+                            </div>
+                            <div class="col-4 folder">
+                                <div class="folder_box">
+                                    <a class="folder_inner_box" href="#work" aria-label="Works"><span class="document"></span></a>
+                                </div>
+                                <div class="folder_info" aria-hidden="true">WORKS</div>
+                            </div>
+                            <div class="col-4 folder">
+                                <div class="folder_box">
+                                    <a class="folder_inner_box" href="#contact" aria-label="Contact"><span class="document"></span></a>
+                                </div>
+                                <div class="folder_info" aria-hidden="true">CONTACT</div>
+                            </div>
+                            </div>
+                        </div>
+                    </nav>
+
+                    <div class="row justify-content-center social_links">
+                    <div class="col-4">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <div class="social_icon_box"><svg class="icon icon-md" aria-hidden="true"><use href="#i-bxl-github"/></svg></div>
+                        </a>
+                    </div>
+                    <div class="col-4">
+                        <a href="https://www.linkedin.com/in//" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <div class="social_icon_box"><svg class="icon icon-md" aria-hidden="true"><use href="#i-bxl-linkedin-square"/></svg></div>
+                        </a>
+                    </div>
+                    <div class="col-4">
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <div class="social_icon_box"><svg class="icon icon-md" aria-hidden="true"><use href="#i-bxl-instagram"/></svg></div>
+                        </a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll down -->
+            <div class="row g-0 justify-content-center">
+                <div class="col-auto">
+                    <a href="#about" aria-label="Scroll down to About">
+                        <span class="scroll-icon">
+                            <span class="scroll-icon__wheel-outer">
+                                <div class="scroll-icon__wheel-inner"></div>
+                            </span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <div class="row g-0 justify-content-center scroll-text" aria-hidden="true">
+                <div class="col-auto"><span> SCROLL DOWN </span></div>
+            </div>
+        </header>
+
+        <!-- About -->
+        <section class="row g-0 justify-content-center align-items-center" id="about" aria-labelledby="about-title">
+            <div class="col-lg-6 col-md-12">
+                <div class="row g-0 about-row">
+                    <div class="col-auto about-col">
+                        <div class="about-bar" aria-hidden="true">
+                            <span class="dot"></span> <span class="dot"></span> <span class="dot"></span>
+                        </div>
+                        <div class="about-content">
+                            <div class="row justify-content-center">
+                                <div class="col-auto about-heading">
+                                    <h2 id="about-title">ABOUT ME</h2>
+                                </div>
+                            </div>
+                            <div class="row justify-content-center">
+                                <p class="col-auto about-description">
+                                    Hi, I'm MARTIN, a software developer with over 2 years of experience. I'm always keen to learn new technologies and experiment with them. When I'm not coding I love to paint, design, capture moments on my lens, or try out something totally different.
+                                </p>
+                            </div>
+                            <div class="row justify-content-center">
+                                <div class="col-auto">
+                                    <a href="https://" target="_blank" rel="noopener noreferrer">
+                                        <div class="resume-link"><svg class="icon icon-md" aria-hidden="true"><use href="#i-bxs-file-pdf"/></svg> RESUME</div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="profile-gif-col">
+                    <img src="assets/img/profile_blink.webp" alt="Pixel-art avatar of MARTIN blinking" width="640" height="704" class="profile_gif" loading="lazy" decoding="async">
+                    <img src="assets/img/sparkle.webp" alt="" width="128" height="128" class="sparkle sparkle-right" loading="lazy">
+                    <img src="assets/img/sparkle.webp" alt="" width="128" height="128" class="sparkle sparkle-left-2" loading="lazy">
+                    <img src="assets/img/sparkle.webp" alt="" width="128" height="128" class="sparkle sparkle-left" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="row g-0 justify-content-center align-items-center" id="skills" aria-labelledby="stack-title">
+            <div class="col-lg-3 col-10">
+                <div class="music-col">
+                    <a href="https://" target="_blank" rel="noopener noreferrer" aria-label="Open the Coding Jams playlist">
+                        <div class="music-img">
+                            <img src="assets/img/music_icon.webp" alt="" width="500" height="500" class="playlist_icon" loading="lazy" decoding="async">
+                        </div>
+                    </a>
+
+                    <div class="music-title">CODING JAMS</div>
+                    <div class="music-artist">MARTIN</div>
+
+                    <div class="row justify-content-center align-items-center">
+                        <div class="col-4 music-icons"><a href="https://" target="_blank" rel="noopener noreferrer" aria-label="Previous track"><svg class="icon" aria-hidden="true"><use href="#i-bxs-chevron-left"/></svg></a></div>
+                        <div class="col-4 music-icons"><a href="https://" target="_blank" rel="noopener noreferrer" aria-label="Play"><svg class="icon" aria-hidden="true"><use href="#i-bx-play"/></svg></a></div>
+                        <div class="col-4 music-icons"><a href="https://" target="_blank" rel="noopener noreferrer" aria-label="Next track"><svg class="icon" aria-hidden="true"><use href="#i-bxs-chevron-right"/></svg></a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7 col-11">
+                <div class="skills-border">
+                    <div class="row g-0 tech-stack-box">
+                        <h2 class="tech-stack-heading" id="stack-title">TECH STACK</h2>
+                        <div class="stack-info">The tools and technologies I use to bring products to life:</div>
+                    </div>
+                    <div class="row g-0 justify-content-center align-items-center skills-icons-row">
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-python"/></svg>
+                            <div class="skill-name">PYTHON</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-javascript"/></svg>
+                            <div class="skill-name">JAVASCRIPT</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-git"/></svg>
+                            <div class="skill-name">GIT</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-aws"/></svg>
+                            <div class="skill-name">AWS</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-html5"/></svg>
+                            <div class="skill-name">HTML5</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-css3"/></svg>
+                            <div class="skill-name">CSS</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-visual-studio"/></svg>
+                            <div class="skill-name">VSCODE</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-mongodb"/></svg>
+                            <div class="skill-name">MONGODB</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-postgresql"/></svg>
+                            <div class="skill-name">POSTGRESQL</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxs-terminal"/></svg>
+                            <div class="skill-name">CLI</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bx-code-curly"/></svg>
+                            <div class="skill-name">REST</div>
+                        </div>
+                        <div class="col-lg-2 col-4">
+                            <svg class="icon icon-lg skill-icon icon-tada" aria-hidden="true"><use href="#i-bxl-kubernetes"/></svg>
+                            <div class="skill-name">KUBERNETES</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="wave-box" aria-hidden="true">
+        <img src="assets/img/wave_grain_bg.webp" alt="" width="1440" height="320" class="wave-divider" loading="lazy">
+    </div>
+    <div class="container-fluid white_bg">
+        <!-- Work -->
+        <section class="row justify-content-center" id="work" aria-labelledby="work-title">
+            <div class="col-10">
+                <h2 class="work-heading" id="work-title">WORKS</h2>
+                <p class="work-sub-heading">
+                    I'm a software engineer with a strong focus on backend development (and occasionally frontend). My professional background includes roles at <b>TATA 1mg</b> and <b>General Electric</b>. When I'm not building for work, I love the creative challenge of bringing fun, new projects to life on the web. Some of them are:
+                </p>
+            </div>
+        </section>
+
+        <div class="row g-0 works-row justify-content-center align-items-center">
+            <div class="col-lg-4 col-md-6 col-sm-12 work-col">
+                <div class="row">
+                    <div class="work_bar">
+                        <div class="work_bar_dots"><span class="dot"></span> <span class="dot"></span> <span class="dot"></span></div>
+                        <div class="work_bar_tab"></div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="work_content">
+                        <h3 class="work_title">TYPING SPEED TESTER</h3>
+                        <p class="work_description">A web application to test and practise typing speed with multiple timings and difficulties.</p>
+                        <div class="row justify-content-center">
+                            <div class="col-auto">
+                                <a href="https:///" target="_blank" rel="noopener noreferrer" aria-label="View Typing Speed Tester">
+                                    <div class="work_btn">VIEW <svg class="icon view-icon" aria-hidden="true"><use href="#i-bx-link-external"/></svg></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12 work-col">
+                <div class="row">
+                    <div class="work_bar">
+                        <div class="work_bar_dots"><span class="dot"></span> <span class="dot"></span> <span class="dot"></span></div>
+                        <div class="work_bar_tab"></div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="work_content">
+                        <h3 class="work_title">CHIPLESS</h3>
+                        <p class="work_description">A shell application in python to keep track of bets of players in teen patti/ poker for playing without chips.</p>
+                        <div class="row justify-content-center">
+                            <div class="col-auto">
+                                <a href="https://" target="_blank" rel="noopener noreferrer" aria-label="View Chipless">
+                                    <div class="work_btn">VIEW <svg class="icon view-icon" aria-hidden="true"><use href="#i-bx-link-external"/></svg></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-12 work-col">
+                <div class="row">
+                    <div class="work_bar">
+                        <div class="work_bar_dots"><span class="dot"></span> <span class="dot"></span> <span class="dot"></span></div>
+                        <div class="work_bar_tab"></div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="work_content">
+                        <h3 class="work_title">NOTEPAL</h3>
+                        <p class="work_description">A very simple notes web app with an intuitive UI to take notes for daily stuff.</p>
+                        <div class="row justify-content-center">
+                            <div class="col-auto">
+                                <a href="https:///" target="_blank" rel="noopener noreferrer" aria-label="View Notepal">
+                                    <div class="work_btn">VIEW <svg class="icon view-icon" aria-hidden="true"><use href="#i-bx-link-external"/></svg></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photography -->
+        <section class="row align-items-center" aria-label="Photography">
+            <div class="col-lg-6 col-12 images_col">
+                <div id="photo-carousel" class="carousel" role="region" aria-roledescription="carousel" aria-label="Photography">
+                    <div class="carousel-inner border_carousel">
+                        <div class="carousel-item">
+                            <img src="assets/img/starry_night.webp" class="d-block w-100" alt="Starry night sky above snow-capped mountains" width="1080" height="720" loading="lazy" decoding="async">
+                        </div>
+                        <div class="carousel-item active">
+                            <img src="assets/img/fort.webp" class="d-block w-100" alt="Looking up at a tall stone fort wall against a blue sky, with a bird flying overhead" width="1080" height="720" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <div class="col-lg-6 col-12">
+                <div class="photography-content">
+                    <div class="photography-description">
+                        <span class="square"></span><span class="square"></span><span class="square"></span><span class="square"></span>
+                        <span class="square"></span><span class="square"></span><span class="square"></span><span class="square"></span>
+                        I also want to travel the world and capture the beauty of nature and people on my lens.
+                        <div>
+                            <a href="https://" target="_blank" rel="noopener noreferrer">
+                                <div class="photography-content">
+                                    <div class="shutterstock_link">MY CLICKS</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="row justify-content-center" id="contact" aria-labelledby="contact-title">
+            <div class="col-lg-7 col-12 contact-col">
+                <img src="assets/img/sparkle_black.webp" alt="" width="128" height="128" class="sparkle sparkle-right" loading="lazy">
+                <img src="assets/img/sparkle_black.webp" alt="" width="128" height="128" class="sparkle sparkle-left-2" loading="lazy">
+                <img src="assets/img/sparkle_black.webp" alt="" width="128" height="128" class="sparkle sparkle-left" loading="lazy">
+                <div class="contact-form">
+                    <form action="mailto:" method="post" enctype="text/plain">
+                        <h2 class="contact-heading" id="contact-title">CONTACT ME</h2>
+                        <div class="contact-description">Get in touch with me</div>
+                        <fieldset>
+                            <input name="name" placeholder="Your name" aria-label="Your name" type="text" autocomplete="name" required>
+                        </fieldset>
+                        <fieldset>
+                            <input name="email" placeholder="Email Address" aria-label="Email address" type="email" autocomplete="email" required>
+                        </fieldset>
+                        <fieldset>
+                            <textarea name="message" placeholder="Your Message..." aria-label="Your message" required></textarea>
+                        </fieldset>
+                        <fieldset>
+                            <button class="contact_btn" type="submit" id="contact-submit">SUBMIT</button>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+    </main>
+
+    <footer class="container-fluid white_bg site-footer">
+        <div class="row justify-content-center footer">
+            <div class="col-auto">
+                <div>DESIGNED and built by</div>
+                <div>&copy; <span id="year">2026</span> MARTIN</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js" defer></script>
+</body>
+</html>
